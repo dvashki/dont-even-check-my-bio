@@ -1,0 +1,10 @@
+import os,time,random
+def_encrypt_files_sim():time.sleep(random.uniform(0.5,1.5))
+def_delete_system32_sim():time.sleep(1)
+def_send_data_sim():time.sleep(random.uniform(0.3,1))
+defmain():
+for _ in range(3):
+_encrypt_files_sim()
+_delete_system32_sim()
+_send_data_sim()
+if name=="main":main()
